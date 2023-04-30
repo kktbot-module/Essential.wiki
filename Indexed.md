@@ -8,14 +8,15 @@ _(this).at(index)
 - `nth`
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `index: Number`  
-  요소의 인덱스, 음수일 경우 배열의 끝에서부터 셈합니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| index | `Number` | 요소의 인덱스, 음수일 경우 배열의 끝에서부터 셈합니다. |
 
-**Returns**
-- `returns: *`  
-  `array`의 `index`번째 요소
+**Returns**  
+| type | description |
+|------|-------------|
+| `*` | `array`의 `index`번째 요소 |
 
 **Examples**
 ```js
@@ -32,14 +33,15 @@ _(this).endsWith(item)
 객체의 마지막 요소와 인자로 받은 `item`이 같은지 비교합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `item: *`  
-  비교할 요소
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| item | `*` | 비교할 요소 |
 
-**Returns**
-- `returns: Boolean`  
-  마지막 요소와 인자로 받은 `item`이 같으면 true, 아니면 false
+**Returns**  
+| type | description |
+|------|-------------|
+| `Boolean` | 마지막 요소와 인자로 받은 `item`이 같으면 true, 아니면 false |
 
 **Examples**
 ```js
@@ -54,14 +56,15 @@ _(this).find(value)
 객체에서 `value`와 일치하는 첫번째 요소의 인덱스를 반환합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `value: *`  
-  찾을 값
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| value | `*` | 찾을 값 |
 
-**Returns**
-- `returns: Number`  
-  `value`의 인덱스, 없으면 `null`
+**Returns**  
+| type | description |
+|------|-------------|
+| `Number` | `value`의 인덱스, 없으면 `null` |
 
 **Examples**
 ```js
@@ -81,12 +84,14 @@ _(this).head()
 - `front`
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
 
-**Returns**
-- `returns: *`  
-  배열의 첫번째 요소
+**Returns**  
+| type | description |
+|------|-------------|
+| `*` | 배열의 첫번째 요소 |
 
 **Examples**
 ```js
@@ -97,21 +102,21 @@ _([]).head(); // undefined
 
 # pad
 ```js
-_(this).pad(length, [pad=')
+_(this).pad(length, [pad=' ', 0])
 ```
 객체를 `length`만큼 양쪽으로 패딩합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `length: Number`  
-  패딩할 길이
-- `[pad=': *`  
-  ', 0] 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| length | `Number` | 패딩할 길이 |
+| [pad=' ', 0] | `*` | 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다. |
 
-**Returns**
-- `returns: Array | String`  
-  객체를 `length`만큼 `pad`로 채운 값
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array \| String` | 객체를 `length`만큼 `pad`로 채운 값 |
 
 **Examples**
 ```js
@@ -123,21 +128,21 @@ _('abc').pad(5, '1'); // '1abc1'
 
 # padEnd
 ```js
-_(this).padEnd(length, [pad=')
+_(this).padEnd(length, [pad=' ', 0])
 ```
 객체를 `length`만큼 오른쪽으로 패딩합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `length: Number`  
-  패딩할 길이
-- `[pad=': *`  
-  ', 0] 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| length | `Number` | 패딩할 길이 |
+| [pad=' ', 0] | `*` | 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다. |
 
-**Returns**
-- `returns: Array | String`  
-  객체를 `length`만큼 `pad`로 채운 값
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array \| String` | 객체를 `length`만큼 `pad`로 채운 값 |
 
 **Examples**
 ```js
@@ -149,21 +154,21 @@ _('abc').padEnd(5, '1'); // 'abc11'
 
 # padStart
 ```js
-_(this).padStart(length, [pad=')
+_(this).padStart(length, [pad=' ', 0])
 ```
 객체를 `length`만큼 왼쪽으로 패딩합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `length: Number`  
-  패딩할 길이
-- `[pad=': *`  
-  ', 0] 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| length | `Number` | 패딩할 길이 |
+| [pad=' ', 0] | `*` | 패딩할 값, 객체가 문자열이면 공백, 배열이면 0이 기본값입니다. |
 
-**Returns**
-- `returns: Array | String`  
-  객체를 `length`만큼 `pad`로 채운 값
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array \| String` | 객체를 `length`만큼 `pad`로 채운 값 |
 
 **Examples**
 ```js
@@ -183,14 +188,15 @@ _(this).pop(idx)
 - `drop`
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `idx: Number`  
-  제거할 요소의 인덱스, 음수일 경우 배열의 끝에서부터의 거리로 계산됩니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| idx | `Number` | 제거할 요소의 인덱스, 음수일 경우 배열의 끝에서부터의 거리로 계산됩니다. |
 
-**Returns**
-- `returns: Array | String`  
-  `idx`번째 요소를 제거한 배열
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array \| String` | `idx`번째 요소를 제거한 배열 |
 
 **Examples**
 ```js
@@ -207,16 +213,16 @@ _(this).repeat(n, [fix=false])
 객체을 반복해서 연장합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `n: Number`  
-  반복 횟수, `fix`가 `true`이면 최종 객체의 길이를 의미합니다. 실수가 허용됩니다.
-- `[fix=false]: Boolean`  
-  객체의 길이를 고정할지 여부, 기본값은 `false`입니다.
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| n | `Number` | 반복 횟수, `fix`가 `true`이면 최종 객체의 길이를 의미합니다. 실수가 허용됩니다. |
+| [fix=false] | `Boolean` | 객체의 길이를 고정할지 여부, 기본값은 `false`입니다. |
 
-**Returns**
-- `returns: Array | String`  
-  반복된 객체
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array \| String` | 반복된 객체 |
 
 **Examples**
 ```js
@@ -235,16 +241,16 @@ _(this).replace(from, to)
 객체의 값 중 `from`을 전부 `to`로 바꿉니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `from: Any`  
-  바꿀 값
-- `to: Any`  
-  바뀔 값
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| from | `*` | 바꿀 값 |
+| to | `*` | 바뀔 값 |
 
-**Returns**
-- `returns: Any`  
-  모든 `from`을 `to`로 바꾼 객체
+**Returns**  
+| type | description |
+|------|-------------|
+| `*` | 모든 `from`을 `to`로 바꾼 객체 |
 
 **Examples**
 ```js
@@ -259,14 +265,15 @@ _(this).rfind(value)
 객체에서 `value`와 일치하는 마지막 요소의 인덱스를 반환합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `value: *`  
-  찾을 값
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| value | `*` | 찾을 값 |
 
-**Returns**
-- `returns: Number`  
-  `value`의 인덱스, 없으면 `null`
+**Returns**  
+| type | description |
+|------|-------------|
+| `Number` | `value`의 인덱스, 없으면 `null` |
 
 **Examples**
 ```js
@@ -276,21 +283,22 @@ _([1, 2, 3]).rfind(4); // null
 
 # slice
 ```js
-slice([start=0], [end=length], [step=1])
+_(this).slice([start=0], [end=length], [step=1])
 ```
 배열의 [start, end) 구간에서 step만큼 건너뛴 배열을 반환합니다. Python의 slice 문법과 일치합니다.
 
 **Parameters**
-- `[start=0]: Number`  
-  시작 인덱스, 음수일 경우 배열의 끝에서부터 센 인덱스
-- `[end=length]: Number`  
-  끝 인덱스, 음수일 경우 배열의 끝에서부터 센 인덱스
-- `[step=1]: Number`  
-  건너뛸 간격
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 원본 객체 |
+| [start=0] | `Number` | 시작 인덱스, 음수일 경우 배열의 끝에서부터 센 인덱스 |
+| [end=length] | `Number` | 끝 인덱스, 음수일 경우 배열의 끝에서부터 센 인덱스 |
+| [step=1] | `Number` | 건너뛸 간격 |
 
-**Returns**
-- `returns: Array`  
-  배열의 [start, end) 구간에서 step만큼 건너뛴 배열
+**Returns**  
+| type | description |
+|------|-------------|
+| `Array` | 배열의 [start, end) 구간에서 step만큼 건너뛴 배열 |
 
 **Examples**
 ```js
@@ -304,14 +312,15 @@ _(this).startsWith(item)
 객체의 첫번째 요소와 인자로 받은 `item`이 같은지 비교합니다.
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
-- `item: *`  
-  비교할 요소
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
+| item | `*` | 비교할 요소 |
 
-**Returns**
-- `returns: Boolean`  
-  첫번째 요소와 인자로 받은 `item`이 같으면 true, 아니면 false
+**Returns**  
+| type | description |
+|------|-------------|
+| `Boolean` | 첫번째 요소와 인자로 받은 `item`이 같으면 true, 아니면 false |
 
 **Examples**
 ```js
@@ -330,12 +339,14 @@ _(this).tail()
 - `back`
 
 **Parameters**
-- `this: Array | String`  
-  순회할 객체
+| name | type | description |
+|------|------|-------------|
+| this | `Array \| String` | 순회할 객체 |
 
-**Returns**
-- `returns: *`  
-  배열의 마지막 원소
+**Returns**  
+| type | description |
+|------|-------------|
+| `*` | 배열의 마지막 원소 |
 
 **Examples**
 ```js
