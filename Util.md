@@ -36,7 +36,7 @@ _(person).chain(v =>
 
 # equal
 ```js
-equal(item1, item2)
+_.equal(item1, item2)
 ```
 두 값이 같은지 비교합니다.
 
@@ -82,7 +82,7 @@ _([1, 2, 3]).isOf(String); // false
 
 # len
 ```js
-len(item)
+_.len(item)
 ```
 `item`의 길이를 반환합니다. Object는 key의 개수를, Set과 Map은 size를, Array와 String은 length를, Number는 자릿수를 반환합니다. 그 외 타입의 객체는 size 또는 length 속성을 반환합니다.
 
@@ -108,7 +108,7 @@ len(123); // 3
 
 # range
 ```js
-range([start=0], end, [step=1])
+_.range([start=0], end, [step=1])
 ```
 start부터 end까지 step만큼 증가하는 배열을 반환한다.
 
@@ -134,7 +134,7 @@ range(10, 1, -2); // [10, 8, 6, 4, 2]
 
 # type
 ```js
-type(obj)
+_.type(obj)
 ```
 객체의 타입 이름을 반환합니다.
 
